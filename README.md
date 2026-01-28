@@ -1,1 +1,4 @@
-# Politica-de-privacidad
+
+En BiMetriks, valoramos la privacidad de nuestros contactos. Esta política describe cómo manejamos la información para nuestras comunicaciones de Business Intelligence.
+
+1. Datos recolectados: Solo procesamos nombres, nombres de empresa y números de teléfono proporcionados para contacto profesional. 2. Uso de datos: La información se utiliza exclusivamente para el envío de mensajes informativos sobre soluciones de análisis de datos y seguimiento de campañas. 3. Terceros: No compartimos datos con terceros, excepto para el procesamiento técnico mediante la API de WhatsApp (Meta). 4. Baja voluntaria: El usuario puede solicitar la baja de nuestras comunicaciones en cualquier momento respondiendo "BAJA" al mensaje de WhatsApp. 5. Contacto: Para dudas sobre sus datos, contactar a contact@bimetriks.com.
